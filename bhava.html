@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiência Bhava — Instituto Escuta Compassiva</title>
+  <meta name="description" content="Programa de Aprendizagem Contemplativa Bhava 2026 e Expedição Contemplativa Bhava — outubro de 2026.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a class="navbar-brand" href="index.html">
+        <img src="Logo Oficial IEC/logo-variacoes-01.png" alt="Instituto Escuta Compassiva">
+      </a>
+      <button class="navbar-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="projetos.html" class="active">Projetos</a></li>
+        <li><a href="manifesto.html">Manifesto</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="faca-parte.html">Faça Parte</a></li>
+        <li><a href="faca-parte.html#doacoes" class="btn-nav">Doe Agora</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section style="background:var(--orange); padding:72px 0 56px; position:relative; overflow:hidden;" class="wave-pattern brand-hero">
+    <div class="container" style="position:relative; z-index:1;">
+      <div class="breadcrumb" style="color:rgba(255,255,255,0.65); margin-bottom:0.75rem;">
+        <a href="index.html" style="color:rgba(255,255,255,0.65);">Home</a> /
+        <a href="projetos.html" style="color:rgba(255,255,255,0.65);">Projetos</a> /
+        Experiência Bhava
+      </div>
+      <span style="background:rgba(255,255,255,0.2); color:white; font-size:0.68rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:0.3rem 0.8rem; border-radius:50px; display:inline-block; margin-bottom:1rem;">◌ Em preparação — 2026</span>
+      <div style="font-size:0.82rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.75); margin-bottom:0.5rem;">Programa de Psicologia e Aprendizagem Contemplativa</div>
+      <h1 style="color:var(--white); font-size:clamp(2rem,5vw,3rem); margin-bottom:1rem;">Experiência Bhava</h1>
+      <p style="color:rgba(255,255,255,0.9); max-width:620px; font-size:1.05rem; line-height:1.75;">
+        Um caminho de estudo, prática e reflexão que introduz e aprofunda temas da psicologia
+        contemplativa e da filosofia budista em conexão com questões desafiadoras do nosso tempo.
+      </p>
+      <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
+        <div style="background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); border-radius:8px; padding:0.75rem 1.2rem; font-size:0.85rem; color:rgba(255,255,255,0.95);"><i class="ph-bold ph-sun"></i> Fev–Ago 2026</div>
+        <div style="background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); border-radius:8px; padding:0.75rem 1.2rem; font-size:0.85rem; color:rgba(255,255,255,0.95);"><i class="ph-bold ph-cloud"></i> Online · Mensal</div>
+        <div style="background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); border-radius:8px; padding:0.75rem 1.2rem; font-size:0.85rem; color:rgba(255,255,255,0.95);"><i class="ph-bold ph-user-circle"></i> Alexandre Vieira</div>
+        <div style="background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.3); border-radius:8px; padding:0.75rem 1.2rem; font-size:0.85rem; color:rgba(255,255,255,0.95);"><i class="ph-bold ph-mountains"></i>️ Prepara p/ Expedição</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAV INTERNA -->
+  <div style="background:var(--white); border-bottom:1px solid #ece8e3; position:sticky; top:var(--nav-height); z-index:100;">
+    <div class="container" style="display:flex; gap:2rem; overflow-x:auto; padding-top:0.9rem; padding-bottom:0.9rem;">
+      <a href="#programa" style="font-size:0.85rem; font-weight:600; color:var(--teal); white-space:nowrap;">Sobre o Programa</a>
+      <a href="#calendario" style="font-size:0.85rem; font-weight:600; color:var(--teal); white-space:nowrap;">Calendário</a>
+      <a href="#equipe" style="font-size:0.85rem; font-weight:600; color:var(--teal); white-space:nowrap;">Equipe</a>
+      <a href="#expedicao" style="font-size:0.85rem; font-weight:600; color:var(--teal); white-space:nowrap;">Expedição Bhava</a>
+    </div>
+  </div>
+
+  <!-- SOBRE O PROGRAMA -->
+  <section id="programa" class="section" style="background:var(--white);">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:2fr 1fr; gap:4rem; align-items:start;">
+        <div>
+          <span class="label">O que é</span>
+          <h2 class="section-title">O Programa Bhava</h2>
+          <div class="divider divider-left"></div>
+          <p style="font-size:1.05rem; font-weight:300; line-height:1.85; margin-bottom:1.25rem;">
+            <em>Bhava</em> é uma palavra sânscrita que significa "ser", "existência", "devir" —
+            a natureza dinâmica da existência em constante transformação. Este programa carrega
+            esse nome com intenção: é uma jornada de transformação pessoal e coletiva.
+          </p>
+          <p>
+            É o nosso programa de aprendizagem contemplativa <strong>preparatório para a Expedição
+            Bhava</strong> que ocorrerá em outubro de 2026. Entre janeiro e agosto de 2026, faremos
+            oito semanas de preparação para nossa jornada. Ao final de cada mês teremos a
+            oportunidade de participar de diferentes práticas associadas a eixos temáticos que
+            combinam com cada local que iremos visitar.
+          </p>
+          <p>
+            Nosso convite é para trilharmos esse caminho de estudo, prática e reflexão que introduz
+            e aprofunda temas da psicologia contemplativa e da filosofia budista em conexão com
+            questões desafiadoras do nosso tempo. Nossa agenda e temas de encontros foram pensados
+            especialmente para uma experiência singela, mas imersiva e cheia de significado.
+          </p>
+
+          <div style="background:var(--light-gray); border-radius:12px; padding:1.5rem 2rem; margin:2rem 0;">
+            <h4 style="color:var(--teal); margin-bottom:0.75rem; font-size:1rem;">A quem se destina</h4>
+            <ul class="bullet-list">
+              <li>Psicólogos e psicoterapeutas interessados em psicologia contemplativa</li>
+              <li>Profissionais de saúde mental em formação continuada</li>
+              <li>Pessoas com prática meditativa que desejam aprofundar a base teórica</li>
+              <li>Todos que sentem o chamado para integrar contemplação e engajamento no mundo</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:1.5rem;">
+          <div style="background:var(--light-gray); border-radius:12px; padding:1.75rem;">
+            <h4 style="color:var(--teal); font-size:0.95rem; margin-bottom:1rem; border-bottom:1px solid #ddd8d0; padding-bottom:0.75rem;">Informações</h4>
+            <div style="display:flex; flex-direction:column; gap:0.9rem;">
+              <div>
+                <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange); margin-bottom:0.2rem;">Período</div>
+                <div style="font-size:0.9rem; color:var(--teal);">Fevereiro a Agosto de 2026</div>
+              </div>
+              <div>
+                <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange); margin-bottom:0.2rem;">Encontros</div>
+                <div style="font-size:0.9rem; color:var(--teal);">8 encontros mensais online</div>
+              </div>
+              <div>
+                <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange); margin-bottom:0.2rem;">Focalizador</div>
+                <div style="font-size:0.9rem; color:var(--teal);">Alexandre Vieira</div>
+              </div>
+              <div>
+                <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange); margin-bottom:0.2rem;">Apoio</div>
+                <div style="font-size:0.9rem; color:var(--teal);">Priscilla Aguiar · Yatra Viagens</div>
+              </div>
+              <div>
+                <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange); margin-bottom:0.2rem;">Status</div>
+                <div style="font-size:0.9rem; color:#e65100; font-weight:600;">◌ Em preparação</div>
+              </div>
+            </div>
+          </div>
+          <div style="background:var(--orange); border-radius:12px; padding:1.75rem; color:white;">
+            <h4 style="color:white; font-size:0.95rem; margin-bottom:0.75rem;">Interesse em participar?</h4>
+            <p style="font-size:0.85rem; color:rgba(255,255,255,0.88); margin-bottom:1.25rem; line-height:1.6;">
+              Cadastre-se para receber informações sobre datas, valores e inscrições assim que o programa for lançado.
+            </p>
+            <a href="faca-parte.html" class="btn btn-secondary" style="width:100%; text-align:center; display:block;">Quero ser avisado</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALENDÁRIO -->
+  <section id="calendario" class="section" style="background:var(--light-gray);">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:3rem;">
+        <span class="label">Agenda</span>
+        <h2 class="section-title">Calendário de Encontros 2026</h2>
+        <p class="section-subtitle">Oito semanas temáticas preparando corpo, mente e espírito para a Expedição Bhava.</p>
+      </div>
+
+      <div style="max-width:780px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--teal);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 1 · 01/fev</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">Ética para um novo milênio</h4>
+        </div>
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--red);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 2 · 01/mar</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">Para além da religião</h4>
+        </div>
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--orange);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 3 · 29/mar</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">Não-violência e contra-colonialismo</h4>
+        </div>
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--green);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 4 · 26/abr</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">Impermanência, fins e recomeços</h4>
+        </div>
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--blue);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 5 · 31/mai</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">Reconhecendo a natureza da insatisfação</h4>
+        </div>
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--dark-red);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 6 · 28/jun</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">O agir pacificador e o manifestar de um nascimento auspicioso</h4>
+        </div>
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--gray);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 7 · 26/jul</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">Dar um olá para a Mãe de todos os Budas</h4>
+        </div>
+
+        <div style="background:var(--white); border-radius:10px; padding:1.5rem; box-shadow:var(--shadow); border-top:4px solid var(--brown);">
+          <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--orange); margin-bottom:0.3rem;">Semana 8 · 30/ago</div>
+          <h4 style="font-size:0.95rem; color:var(--teal); line-height:1.3;">Entre mundos: identidades e deslocamentos</h4>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCALIZADOR -->
+  <section id="equipe" class="section" style="background:var(--white);">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:3rem;">
+        <span class="label">Quem conduz</span>
+        <h2 class="section-title">Focalizador do Programa</h2>
+      </div>
+      <div style="max-width:700px; margin:0 auto; background:var(--light-gray); border-radius:16px; padding:2.5rem; display:flex; gap:2rem; align-items:flex-start;">
+        <div style="width:80px; height:80px; border-radius:50%; background:var(--teal); display:flex; align-items:center; justify-content:center; color:white; font-size:2rem; font-weight:700; font-family:var(--font-title); flex-shrink:0;">A</div>
+        <div>
+          <div style="font-weight:700; color:var(--teal); font-size:1.15rem; margin-bottom:0.25rem;">Alexandre Vieira</div>
+          <div style="font-size:0.75rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange); margin-bottom:1rem;">Focalizador · Vice-presidente do IEC</div>
+          <p style="font-size:0.9rem; line-height:1.75; margin-bottom:1rem;">
+            Psicólogo e psicoterapeuta com mestrado e doutorado em Sociologia Política (UFSC).
+            Há mais de 15 anos dedica seus estudos à integração das ciências contemplativas do norte
+            da Índia com o pensamento científico e filosófico do ocidente. Participou da 22ª Conferência
+            do Mind and Life Institute e foi recebido pelo SS o 14º Dalai Lama no Ladakh.
+          </p>
+          <p style="font-size:0.9rem; line-height:1.75;">
+            Sua prática clínica integra a psicologia contemplativa da tradição de Nalanda com a
+            psicologia profunda de Carl Gustav Jung. Atualmente vive em Florianópolis e dedica-se
+            inteiramente à psicoterapia e à propagação da psicoterapia contemplativa no Brasil.
+          </p>
+          <div style="display:flex; gap:0.75rem; margin-top:1.25rem;">
+            <a href="http://www.alexandrevieirapsi.com.br" target="_blank" rel="noopener" class="team-links" style="font-size:0.8rem; font-weight:500; color:var(--blue); border:1px solid var(--blue); padding:0.25rem 0.7rem; border-radius:50px; transition:all 0.2s;">Site</a>
+            <a href="https://instagram.com/alevieira.psi" target="_blank" rel="noopener" style="font-size:0.8rem; font-weight:500; color:var(--blue); border:1px solid var(--blue); padding:0.25rem 0.7rem; border-radius:50px; transition:all 0.2s;">@alevieira.psi</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPEDIÇÃO BHAVA -->
+  <section id="expedicao" class="section wave-pattern" style="background:var(--teal);">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center;">
+        <div>
+          <span class="label" style="color:var(--orange);">A jornada</span>
+          <h2 style="color:var(--white); margin-bottom:1rem;">Expedição Contemplativa Bhava</h2>
+          <div style="width:50px; height:4px; background:var(--orange); border-radius:2px; margin-bottom:2rem;"></div>
+          <p style="color:rgba(255,255,255,0.9); font-size:1.05rem; line-height:1.85; margin-bottom:1.25rem;">
+            Ao final do programa de preparação, chegamos ao que tudo isso estava construindo:
+            a <strong style="color:var(--orange);">Expedição Contemplativa Bhava</strong>, prevista
+            para outubro de 2026.
+          </p>
+          <p style="color:rgba(255,255,255,0.82); line-height:1.75; margin-bottom:1.25rem;">
+            Uma jornada imersiva e transformadora que integra práticas meditativas diárias,
+            reflexão coletiva e intercâmbio intercultural em contato profundo com a natureza.
+            Uma experiência singela, mas cheia de significado — para quem está pronto para
+            um encontro mais profundo consigo mesmo e com o mundo.
+          </p>
+          <p style="color:rgba(255,255,255,0.82); line-height:1.75; margin-bottom:2rem;">
+            As inscrições para a expedição estão vinculadas à participação no Programa Bhava
+            (fevereiro a agosto de 2026). A preparação ao longo do ano é o caminho para chegar.
+          </p>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <div style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:0.75rem 1.2rem; text-align:center;">
+              <div style="font-size:1.3rem; font-weight:700; color:var(--orange);">Out</div>
+              <div style="font-size:0.75rem; color:rgba(255,255,255,0.7);">2026</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:0.75rem 1.2rem; text-align:center;">
+              <div style="font-size:1.3rem; font-weight:700; color:var(--orange);"><i class="ph-bold ph-mountains"></i>️</div>
+              <div style="font-size:0.75rem; color:rgba(255,255,255,0.7);">Imersão presencial</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:0.75rem 1.2rem; text-align:center;">
+              <div style="font-size:1.3rem; font-weight:700; color:var(--orange);">8</div>
+              <div style="font-size:0.75rem; color:rgba(255,255,255,0.7);">meses de prep.</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); border-radius:16px; padding:2.5rem;">
+            <h3 style="color:var(--orange); font-size:1.05rem; margin-bottom:1.5rem;">O que você vai vivenciar</h3>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:1rem;">
+              <li style="display:flex; gap:0.75rem; color:rgba(255,255,255,0.85); font-size:0.92rem; line-height:1.6;">
+                <span style="color:var(--orange); flex-shrink:0; margin-top:2px;">◆</span>
+                Práticas meditativas diárias em ambiente natural
+              </li>
+              <li style="display:flex; gap:0.75rem; color:rgba(255,255,255,0.85); font-size:0.92rem; line-height:1.6;">
+                <span style="color:var(--orange); flex-shrink:0; margin-top:2px;">◆</span>
+                Grupos de reflexão e investigação contemplativa coletiva
+              </li>
+              <li style="display:flex; gap:0.75rem; color:rgba(255,255,255,0.85); font-size:0.92rem; line-height:1.6;">
+                <span style="color:var(--orange); flex-shrink:0; margin-top:2px;">◆</span>
+                Intercâmbio intercultural com diferentes cosmovisões
+              </li>
+              <li style="display:flex; gap:0.75rem; color:rgba(255,255,255,0.85); font-size:0.92rem; line-height:1.6;">
+                <span style="color:var(--orange); flex-shrink:0; margin-top:2px;">◆</span>
+                Integração dos aprendizados do Programa Bhava
+              </li>
+              <li style="display:flex; gap:0.75rem; color:rgba(255,255,255,0.85); font-size:0.92rem; line-height:1.6;">
+                <span style="color:var(--orange); flex-shrink:0; margin-top:2px;">◆</span>
+                Construção de vínculos profundos com a comunidade IEC
+              </li>
+            </ul>
+            <div style="margin-top:2rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,0.15);">
+              <p style="font-size:0.82rem; color:rgba(255,255,255,0.6); margin-bottom:1rem;">
+                Inscrições abertas para o Programa Bhava (preparatório).
+                A expedição é o destino — o programa é o caminho.
+              </p>
+              <a href="faca-parte.html" class="btn btn-orange" style="width:100%; text-align:center; display:block;">Quero participar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUTROS PROJETOS -->
+  <section class="section-sm" style="background:var(--white);">
+    <div class="container">
+      <h3 style="color:var(--teal); margin-bottom:1.5rem;">Outros projetos do IEC</h3>
+      <div class="grid-3">
+        <a href="aceitacao-radical.html" style="display:block; background:var(--light-gray); border-radius:10px; padding:1.25rem; border-left:4px solid var(--teal); transition:all 0.2s;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='var(--shadow)'" onmouseout="this.style.transform=''; this.style.boxShadow=''">
+          <div style="font-size:0.7rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--teal); margin-bottom:0.3rem;">Grupo de Estudos</div>
+          <div style="font-weight:700; color:var(--teal); font-size:0.95rem;">Aceitação Radical →</div>
+        </a>
+        <a href="the-way-out.html" style="display:block; background:var(--light-gray); border-radius:10px; padding:1.25rem; border-left:4px solid var(--red); transition:all 0.2s;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='var(--shadow)'" onmouseout="this.style.transform=''; this.style.boxShadow=''">
+          <div style="font-size:0.7rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--red); margin-bottom:0.3rem;">Workshop</div>
+          <div style="font-weight:700; color:var(--teal); font-size:0.95rem;">The Way Out →</div>
+        </a>
+        <a href="manifesto.html" style="display:block; background:var(--light-gray); border-radius:10px; padding:1.25rem; border-left:4px solid var(--brown); transition:all 0.2s;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='var(--shadow)'" onmouseout="this.style.transform=''; this.style.boxShadow=''">
+          <div style="font-size:0.7rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--brown); margin-bottom:0.3rem;">Texto fundador</div>
+          <div style="font-weight:700; color:var(--teal); font-size:0.95rem;">Nosso Manifesto →</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="Logo Oficial IEC/logo-variacoes-01.png" alt="Instituto Escuta Compassiva" style="filter:brightness(0) invert(1);">
+          <p>Uma comunidade de escuta, cuidado e aprendizagem contemplativa.</p>
+        </div>
+        <div class="footer-col"><h5>Instituto</h5><ul><li><a href="quem-somos.html">Quem Somos</a></li><li><a href="manifesto.html">Manifesto</a></li></ul></div>
+        <div class="footer-col"><h5>Projetos</h5><ul><li><a href="aceitacao-radical.html">Aceitação Radical</a></li><li><a href="the-way-out.html">The Way Out</a></li><li><a href="bhava.html">Experiência Bhava</a></li></ul></div>
+        <div class="footer-col"><h5>Participe</h5><ul><li><a href="faca-parte.html">Faça Parte</a></li><li><a href="faca-parte.html#doacoes">Doe Agora</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+        <span>© 2026 Instituto Escuta Compassiva.</span>
+        <span>Feito com <i class="ph-bold ph-leaf"></i> e prática contemplativa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const menu   = document.getElementById('navMenu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.DS_Store
+*.ai
+~$*
+.claude/
+brand-book IEC/
+*.docx
